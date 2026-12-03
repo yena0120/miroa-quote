@@ -1,4 +1,4 @@
-:HL["/miroa-quote/_next/static/chunks/3y5to8b3t4-w3.css","style"]
+:HL["/miroa-quote/_next/static/chunks/3qvtuhuzfz2bq.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"k6OmM_vi1XKvxuKrN6OXo","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"XNLRTXpvzbiqUkCXksDJd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
