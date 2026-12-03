@@ -1,4 +1,4 @@
 :HL["/miroa-quote/_next/static/chunks/3sxqgzup8h3cf.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"q","h":96,"c":"$Q2"}]]
-0:{"b":"sgtrYZLYgeGVAT6h5Wn3D","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"p_C3nkArWdBBjTZS3CPc0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
