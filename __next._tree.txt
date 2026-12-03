@@ -1,3 +1,3 @@
-:HL["/miroa-quote/_next/static/chunks/29_m-8b4__k78.css","style"]
+:HL["/miroa-quote/_next/static/chunks/3sxqgzup8h3cf.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"lNHPYV-iJGDZzG7Yjmfgm","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"sgtrYZLYgeGVAT6h5Wn3D","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
